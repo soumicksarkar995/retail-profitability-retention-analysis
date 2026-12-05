@@ -1,0 +1,5 @@
+channel_id,channel_name,channel_fee_rate
+CH-WEB,Direct Website,0.0220
+CH-MKT,Marketplace,0.1050
+CH-APP,Mobile App,0.0200
+

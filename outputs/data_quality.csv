@@ -1,0 +1,13 @@
+check,result,value
+source,Deterministic fictional demo data,seed=20261205
+date_range,Generated window,2024-01-01 to 2025-12-31
+customer_rows,Count,7113
+order_rows,Distinct orders,15835
+sales_line_rows,Count,36477
+duplicate_sales_line_ids,Count,0
+orphan_customer_references,Count,0
+orphan_product_references,Count,0
+orphan_order_references,Count,0
+net_sales_reconciliation,Max absolute line variance (INR),0.00
+negative_contribution_lines,Count (possible in promo/channel model),1027
+

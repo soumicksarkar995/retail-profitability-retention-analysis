@@ -1,0 +1,43 @@
+-- Starter DAX measures for the synthetic retail demo model.
+
+Net Sales (INR) =
+SUM ( fact_sales[net_sales] )
+
+Contribution Profit (INR) =
+SUM ( fact_sales[contribution_profit] )
+
+Contribution Margin % =
+DIVIDE ( [Contribution Profit (INR)], [Net Sales (INR)] )
+
+Gross Sales (INR) =
+SUM ( fact_sales[gross_sales] )
+
+Discount Amount (INR) =
+SUM ( fact_sales[discount_amount] )
+
+Discount Rate % =
+DIVIDE ( [Discount Amount (INR)], [Gross Sales (INR)] )
+
+Order Count =
+DISTINCTCOUNT ( fact_sales[order_id] )
+
+Average Order Value (INR) =
+DIVIDE ( [Net Sales (INR)], [Order Count] )
+
+Customer Count =
+DISTINCTCOUNT ( fact_sales[customer_id] )
+
+Repeat Customers =
+COUNTROWS (
+    FILTER (
+        VALUES ( dim_customer[customer_id] ),
+        CALCULATE ( DISTINCTCOUNT ( fact_sales[order_id] ) ) > 1
+    )
+)
+
+Repeat Customer Rate % =
+DIVIDE ( [Repeat Customers], [Customer Count] )
+
+-- The repeat-customer measures respect the active report filter context.
+-- For a whole-window repeat rate, remove date filters deliberately and label the scope.
+

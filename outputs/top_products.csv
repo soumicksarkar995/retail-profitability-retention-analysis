@@ -1,0 +1,22 @@
+product_id,product_name,category,orders,units,net_sales,contribution_profit
+P-ELE-05,Electronics Item 05,Electronics,843,1227,20754192.62,3328065.55
+P-ELE-07,Electronics Item 07,Electronics,820,1200,17224261.72,3700567.29
+P-ELE-03,Electronics Item 03,Electronics,907,1340,11733211.54,1646077.33
+P-HOM-03,Home & Kitchen Item 03,Home & Kitchen,950,1437,11310858.76,3723419.68
+P-HOM-07,Home & Kitchen Item 07,Home & Kitchen,970,1377,10607104.72,3808546.51
+P-OUT-04,Outdoor Item 04,Outdoor,613,915,10585940.53,3981570.78
+P-HOM-05,Home & Kitchen Item 05,Home & Kitchen,977,1439,10236229.61,3999436.96
+P-HOM-01,Home & Kitchen Item 01,Home & Kitchen,924,1334,9683184.27,3652125.70
+P-OUT-01,Outdoor Item 01,Outdoor,670,991,8659161.04,3234891.41
+P-OUT-08,Outdoor Item 08,Outdoor,652,950,8648253.13,2901186.28
+P-HOM-04,Home & Kitchen Item 04,Home & Kitchen,967,1445,8610794.68,3037484.77
+P-OUT-02,Outdoor Item 02,Outdoor,687,994,8461419.06,2908155.40
+P-HOM-06,Home & Kitchen Item 06,Home & Kitchen,953,1391,7458960.90,2527129.11
+P-ELE-04,Electronics Item 04,Electronics,840,1260,5889702.53,1029840.22
+P-OUT-05,Outdoor Item 05,Outdoor,678,1018,5732912.19,1744965.28
+P-APP-08,Apparel Item 08,Apparel,840,1232,4747382.69,1845791.10
+P-APP-07,Apparel Item 07,Apparel,863,1270,4356215.54,1566588.95
+P-APP-02,Apparel Item 02,Apparel,830,1238,4255775.56,1636442.63
+P-OUT-07,Outdoor Item 07,Outdoor,578,833,3842346.10,1395323.19
+P-APP-03,Apparel Item 03,Apparel,916,1347,3832356.24,1423639.95
+

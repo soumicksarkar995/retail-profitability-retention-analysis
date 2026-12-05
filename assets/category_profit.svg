@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 400" role="img" aria-label="Contribution profit and margin by category">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="190" y="32" font-family="Arial" font-size="20" font-weight="700" fill="#123047">Contribution profit and margin by category</text>
+<text x="176" y="87" text-anchor="end" font-family="Arial" font-size="13" fill="#324b5e">Electronics</text>
+<rect x="190" y="64" width="291.2" height="28" rx="5" fill="#16a085"/>
+<text x="490.2" y="84" font-family="Arial" font-size="12" fill="#324b5e">₹11.20M · 17.4% margin</text>
+<text x="176" y="135" text-anchor="end" font-family="Arial" font-size="13" fill="#324b5e">Home &amp; Kitchen</text>
+<rect x="190" y="112" width="580.0" height="28" rx="5" fill="#16a085"/>
+<text x="779.0" y="132" font-family="Arial" font-size="12" fill="#324b5e">₹22.31M · 35.9% margin</text>
+<text x="176" y="183" text-anchor="end" font-family="Arial" font-size="13" fill="#324b5e">Outdoor</text>
+<rect x="190" y="160" width="437.9" height="28" rx="5" fill="#16a085"/>
+<text x="636.9" y="180" font-family="Arial" font-size="12" fill="#324b5e">₹16.85M · 35.0% margin</text>
+<text x="176" y="231" text-anchor="end" font-family="Arial" font-size="13" fill="#324b5e">Apparel</text>
+<rect x="190" y="208" width="272.0" height="28" rx="5" fill="#16a085"/>
+<text x="471.0" y="228" font-family="Arial" font-size="12" fill="#324b5e">₹10.47M · 39.1% margin</text>
+<text x="176" y="279" text-anchor="end" font-family="Arial" font-size="13" fill="#324b5e">Beauty</text>
+<rect x="190" y="256" width="140.3" height="28" rx="5" fill="#16a085"/>
+<text x="339.3" y="276" font-family="Arial" font-size="12" fill="#324b5e">₹5.40M · 53.7% margin</text>
+<text x="176" y="327" text-anchor="end" font-family="Arial" font-size="13" fill="#324b5e">Office</text>
+<rect x="190" y="304" width="73.7" height="28" rx="5" fill="#16a085"/>
+<text x="272.7" y="324" font-family="Arial" font-size="12" fill="#324b5e">₹2.84M · 28.6% margin</text>
+</svg>

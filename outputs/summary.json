@@ -1,0 +1,17 @@
+{
+  "date_range": "2024-01-01 to 2025-12-31",
+  "currency": "INR",
+  "customers": 7113,
+  "orders": 15835,
+  "sales_lines": 36477,
+  "products": 48,
+  "gross_sales": 236410776.64,
+  "discount_amount": 14917638.03,
+  "net_sales": 221493138.61,
+  "contribution_profit": 69064178.73,
+  "contribution_margin_pct": 0.3118,
+  "discount_rate_pct": 0.0631,
+  "average_order_value": 13987.57,
+  "repeat_customers": 4181,
+  "repeat_customer_rate_pct": 0.5878
+}

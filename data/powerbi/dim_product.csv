@@ -1,0 +1,50 @@
+product_id,product_name,category,list_price,unit_cost_ratio
+P-ELE-01,Electronics Item 01,Electronics,1500.80,0.6917
+P-ELE-02,Electronics Item 02,Electronics,1672.12,0.7123
+P-ELE-03,Electronics Item 03,Electronics,9383.40,0.7375
+P-ELE-04,Electronics Item 04,Electronics,5035.89,0.7022
+P-ELE-05,Electronics Item 05,Electronics,18299.79,0.7140
+P-ELE-06,Electronics Item 06,Electronics,2776.53,0.7113
+P-ELE-07,Electronics Item 07,Electronics,15498.29,0.6677
+P-ELE-08,Electronics Item 08,Electronics,1740.21,0.6943
+P-HOM-01,Home & Kitchen Item 01,Home & Kitchen,7688.26,0.5250
+P-HOM-02,Home & Kitchen Item 02,Home & Kitchen,2175.77,0.5037
+P-HOM-03,Home & Kitchen Item 03,Home & Kitchen,8342.17,0.5697
+P-HOM-04,Home & Kitchen Item 04,Home & Kitchen,6362.63,0.5424
+P-HOM-05,Home & Kitchen Item 05,Home & Kitchen,7490.05,0.5122
+P-HOM-06,Home & Kitchen Item 06,Home & Kitchen,5691.70,0.5555
+P-HOM-07,Home & Kitchen Item 07,Home & Kitchen,8192.00,0.5383
+P-HOM-08,Home & Kitchen Item 08,Home & Kitchen,1044.20,0.5458
+P-APP-01,Apparel Item 01,Apparel,2579.63,0.4743
+P-APP-02,Apparel Item 02,Apparel,3736.31,0.4992
+P-APP-03,Apparel Item 03,Apparel,3076.70,0.5138
+P-APP-04,Apparel Item 04,Apparel,2373.16,0.4513
+P-APP-05,Apparel Item 05,Apparel,1917.47,0.4817
+P-APP-06,Apparel Item 06,Apparel,1227.60,0.4552
+P-APP-07,Apparel Item 07,Apparel,3713.86,0.5261
+P-APP-08,Apparel Item 08,Apparel,4184.51,0.4981
+P-BEA-01,Beauty Item 01,Beauty,638.67,0.3543
+P-BEA-02,Beauty Item 02,Beauty,1517.72,0.3896
+P-BEA-03,Beauty Item 03,Beauty,675.39,0.3917
+P-BEA-04,Beauty Item 04,Beauty,1708.40,0.3955
+P-BEA-05,Beauty Item 05,Beauty,2241.75,0.3575
+P-BEA-06,Beauty Item 06,Beauty,401.63,0.3863
+P-BEA-07,Beauty Item 07,Beauty,1593.06,0.3291
+P-BEA-08,Beauty Item 08,Beauty,2325.85,0.3517
+P-OFF-01,Office Item 01,Office,2018.25,0.6386
+P-OFF-02,Office Item 02,Office,2180.60,0.5902
+P-OFF-03,Office Item 03,Office,1080.02,0.5726
+P-OFF-04,Office Item 04,Office,2147.54,0.6110
+P-OFF-05,Office Item 05,Office,367.51,0.6393
+P-OFF-06,Office Item 06,Office,2032.94,0.6117
+P-OFF-07,Office Item 07,Office,597.45,0.5798
+P-OFF-08,Office Item 08,Office,1333.31,0.6285
+P-OUT-01,Outdoor Item 01,Outdoor,9255.25,0.5266
+P-OUT-02,Outdoor Item 02,Outdoor,9036.34,0.5520
+P-OUT-03,Outdoor Item 03,Outdoor,403.78,0.5591
+P-OUT-04,Outdoor Item 04,Outdoor,12286.68,0.5246
+P-OUT-05,Outdoor Item 05,Outdoor,5997.42,0.5885
+P-OUT-06,Outdoor Item 06,Outdoor,2260.62,0.5794
+P-OUT-07,Outdoor Item 07,Outdoor,4919.48,0.5322
+P-OUT-08,Outdoor Item 08,Outdoor,9577.91,0.5674
+
