@@ -742,6 +742,7 @@ This case study examines a fictional omnichannel retailer over **{summary['date_
 ## Project contents
 
 - [`dashboard/index.html`](dashboard/index.html) — compact visual walkthrough.
+- [`assets/screenshots/`](assets/screenshots/) — social-ready screenshots of the dashboard and its key charts.
 - [`data/synthetic/`](data/synthetic/) — synthetic source tables plus compact customer and order-line samples for browsing.
 - [`data/powerbi/`](data/powerbi/) — dimension tables and a compact fact-table sample for a Power BI model.
 - [`outputs/`](outputs/) — aggregate CSV results, Excel workbook, SQLite database, and data quality summary.
@@ -757,6 +758,8 @@ This case study examines a fictional omnichannel retailer over **{summary['date_
 ![Contribution profit by category](assets/category_profit.svg)
 
 ![Customer retention by acquisition cohort](assets/cohort_retention.svg)
+
+![Full dashboard screenshot](assets/screenshots/dashboard.jpg)
 
 ## Reproduce the project
 
